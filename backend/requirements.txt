@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+openai
+pydantic-settings
+python-dotenv
+requests
+pytest
+sentence-transformers
+numpy
